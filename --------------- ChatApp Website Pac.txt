@@ -1,0 +1,5 @@
+--------------- ChatApp Website Package Inatall---------------
+
+1. npm init -y
+
+2. npm i socket.io

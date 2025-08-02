@@ -1,0 +1,29 @@
+.left,
+.right,
+.center {
+     width: 50%;
+     clear: both;
+}
+.right{
+    float: right;
+    text-align: right;
+    
+}
+.center{
+    text-align: center;
+    margin: auto;
+}
+.mid-section{
+    /* background-color: navajowhite; */
+    height: 500px;
+}
+.first,.second{
+  width: 100%;
+}
+.first{
+    height: 90%;
+    overflow: auto;
+}
+.second{
+    height: 10%;
+}
